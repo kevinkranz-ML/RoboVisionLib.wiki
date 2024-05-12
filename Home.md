@@ -1,8 +1,7 @@
-1. [[What is RoboVisionLib? | wiki#What is RoboVisionLib]]
+1. [What is RoboVisionLib?](https://github.com/kevinkranz-ML/RoboVisionLib/wiki#What is RoboVisionLib?)
 2. What is the purpose of RoboVisionLib?
 3. What are the underlying concepts?
 4. How does it achieve its goals?
-[[ Link text | page_title#header_title ]]
 
 # What is RoboVisionLib?
 [Placeholder]
