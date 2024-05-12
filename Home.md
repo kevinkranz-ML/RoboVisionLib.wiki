@@ -3,7 +3,7 @@
 1. [What is RoboVisionLib?](#What-is-RoboVisionLib?)
 2. [What is the purpose of RoboVisionLib?](https://github.com/kevinkranz-ML/RoboVisionLib/wiki#What-is-the-purpose-of-RoboVisionLib?)
 3. [What are the underlying concepts?](https://github.com/kevinkranz-ML/RoboVisionLib/wiki#What-are-the-underlying-concepts?)
-4. [How does it achieve its goals?](#How-does-it-achieve-its-goals?)
+4. [How does it achieve its goals?](#how-does-it-achieve-its-goals?)
 
 # What is RoboVisionLib?
 [Placeholder]
