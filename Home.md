@@ -1,4 +1,5 @@
-![image](https://github.com/kevinkranz-ML/RoboVisionLib/assets/149202325/d1af7627-d903-4901-b526-81c10c706c69)
+![image](https://github.com/kevinkranz-ML/RoboVisionLib/assets/149202325/ec4c417f-c862-498a-9be4-3e5213adf753)
+
 
 1. [What is RoboVisionLib?](#what-is-RoboVisionLib)
 2. [What is the purpose of RoboVisionLib?](#what-is-the-purpose-of-RoboVisionLib)
